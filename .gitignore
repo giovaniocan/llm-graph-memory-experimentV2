@@ -1,0 +1,17 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+
+# Raw experiment artifacts
+*/experimento/data/*.jsonl
+
+# Optional local Obsidian state
+.obsidian/workspace.json
